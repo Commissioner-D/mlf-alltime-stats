@@ -1,6 +1,12 @@
 {
   "season": 2026,
   "teams": {
+    "1743561": {
+      "team_id": 1743561,
+      "name": "New Fernitz Dudemeisters",
+      "owner": "Gentlebert",
+      "division": "Rigel"
+    },
     "1743511": {
       "team_id": 1743511,
       "name": "Semmel Warriors",
@@ -11,12 +17,6 @@
       "team_id": 1743547,
       "name": "Corncob Stealers",
       "owner": "Robert0815",
-      "division": "Rigel"
-    },
-    "1743561": {
-      "team_id": 1743561,
-      "name": "New Fernitz Dudemeisters",
-      "owner": "Gentlebert",
       "division": "Rigel"
     },
     "1748415": {
@@ -978,6 +978,86 @@
       "t2_id": 1748858,
       "t2_name": "Saurau Lightning Rockets",
       "t2_score": 84.2
+    },
+    {
+      "week": 12,
+      "game_id": "58878330",
+      "t1_id": 1740691,
+      "t1_name": "Toronto WaterBoyz",
+      "t1_score": 122.14,
+      "t2_id": 1740277,
+      "t2_name": "Graz Raccoons",
+      "t2_score": 112.4
+    },
+    {
+      "week": 12,
+      "game_id": "58877031",
+      "t1_id": 1740692,
+      "t1_name": "Waltendorf Walrus",
+      "t1_score": 78.34,
+      "t2_id": 1743544,
+      "t2_name": "X-Ray Sackers",
+      "t2_score": 112.96
+    },
+    {
+      "week": 12,
+      "game_id": "58877034",
+      "t1_id": 1744030,
+      "t1_name": "Cheeseheads",
+      "t1_score": 132.64,
+      "t2_id": 1743547,
+      "t2_name": "Corncob Stealers",
+      "t2_score": 83.36
+    },
+    {
+      "week": 12,
+      "game_id": "58878329",
+      "t1_id": 1743511,
+      "t1_name": "Semmel Warriors",
+      "t1_score": 74.72,
+      "t2_id": 1743561,
+      "t2_name": "New Fernitz Dudemeisters",
+      "t2_score": 79.0
+    },
+    {
+      "week": 12,
+      "game_id": "58878333",
+      "t1_id": 1748247,
+      "t1_name": "Herz-Jesu Hillbillies",
+      "t1_score": 117.76,
+      "t2_id": 1743851,
+      "t2_name": "Graz Moeflers",
+      "t2_score": 116.52
+    },
+    {
+      "week": 12,
+      "game_id": "58878331",
+      "t1_id": 1749149,
+      "t1_name": "Großarl Goats",
+      "t1_score": 198.2,
+      "t2_id": 1745690,
+      "t2_name": "Vienna BBB",
+      "t2_score": 66.92
+    },
+    {
+      "week": 12,
+      "game_id": "58878332",
+      "t1_id": 1748858,
+      "t1_name": "Saurau Lightning Rockets",
+      "t1_score": 74.04,
+      "t2_id": 1748415,
+      "t2_name": "Graz Scoundrels",
+      "t2_score": 92.72
+    },
+    {
+      "week": 12,
+      "game_id": "58878334",
+      "t1_id": 1730487,
+      "t1_name": "Chuck Pirates",
+      "t1_score": 69.02,
+      "t2_id": 1748478,
+      "t2_name": "Sparkling Unicorns",
+      "t2_score": 98.94
     }
   ],
   "postseason": [],
