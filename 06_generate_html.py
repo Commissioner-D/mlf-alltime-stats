@@ -379,7 +379,7 @@ td .score-tie    { color: var(--orange); font-weight: 600; }
     </section>
 
     <section>
-      <h2>Postseason Performance <span class="h2-note">nur abgeschlossene Saisonen</span></h2>
+      <h2>Postseason Performance</h2>
       <table class="stat" id="po-perf-table">
         <thead><tr id="po-perf-head"></tr></thead>
         <tbody id="po-perf-body"></tbody>
