@@ -97,6 +97,13 @@ main { padding: 20px; max-width: 1400px; margin: 0 auto; }
 .view.active { display: block; }
 
 section { margin-bottom: 32px; }
+.h2-note {
+  color: var(--text-muted);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  margin-left: 6px;
+}
 section h2 {
   font-size: 14px;
   font-weight: 600;
@@ -372,7 +379,7 @@ td .score-tie    { color: var(--orange); font-weight: 600; }
     </section>
 
     <section>
-      <h2>Postseason Performance</h2>
+      <h2>Postseason Performance <span class="h2-note">nur abgeschlossene Saisonen</span></h2>
       <table class="stat" id="po-perf-table">
         <thead><tr id="po-perf-head"></tr></thead>
         <tbody id="po-perf-body"></tbody>
