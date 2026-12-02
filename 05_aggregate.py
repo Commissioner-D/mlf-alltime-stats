@@ -133,7 +133,39 @@ def compute_champions(nfl_seasons, flea_seasons, lookup):
 
 
 def compute_postseason_perf(all_games, mapping, nfl_seasons, flea_seasons, lookup):
-    """Pro Team: Seasons, Playoffs, Div Titles, 1st Round Bye, 1st Overall."""
+    """Pro Team: Seasons, Playoffs, Div Titles, 1st Round Bye, 1st Overall.
+
+    Zaehlt NUR abgeschlossene Saisonen. Div-Titel und "1st Overall" werden
+    aus den Regular-Season-Records berechnet - in einer laufenden Saison
+    waere das bloss der aktuelle Tabellenstand und kein Titel. Auch die
+    Saison-Zahl selbst klammert die laufende Saison aus, sonst wuerden alle
+    Prozentwerte waehrend der Saison faelschlich sinken (Playoffs und Bye
+    sind ja erst am Saisonende moeglich).
+    Abgeschlossen = die komplette Regular Season ist gespielt. Genau dann
+    stehen Division-Titel und "1st Overall" fest; auf das erste Playoff-
+    Ergebnis zu warten wuerde sie eine Woche zu spaet eintragen. Ob ein
+    Titel rechnerisch schon frueher fix war, spielt bewusst keine Rolle.
+    Die Laenge der Regular Season wird aus der juengsten fertigen Saison
+    derselben Plattform abgeleitet, nicht fest verdrahtet.
+    """
+    completed = set()
+    for src in (nfl_seasons, flea_seasons):
+        rs_len = {}  # Jahr -> letzte RS-Woche, nur fertige Saisonen
+        for year, data in src.items():
+            if data.get('postseason') or data.get('champion_id') is not None:
+                completed.add(year)
+                weeks = [g['week'] for g in data.get('regular_season', [])]
+                if weeks:
+                    rs_len[year] = max(weeks)
+        if not rs_len:
+            continue
+        expected = rs_len[max(rs_len)]
+        for year, data in src.items():
+            if year in completed:
+                continue
+            weeks = [g['week'] for g in data.get('regular_season', [])]
+            if weeks and max(weeks) >= expected:
+                completed.add(year)
 
     # Sammle: pro Saison + Team -> teilgenommen, playoff, division_rank=1, overall_rank=1, hatte_bye
     team_season_data = defaultdict(lambda: defaultdict(lambda: {
@@ -143,6 +175,8 @@ def compute_postseason_perf(all_games, mapping, nfl_seasons, flea_seasons, looku
 
     # in_league + playoffs aus Games
     for g in all_games:
+        if g['season'] not in completed:
+            continue
         for name in (g['t1'], g['t2']):
             d = team_season_data[name][g['season']]
             d['in_league'] = True
@@ -163,6 +197,8 @@ def compute_postseason_perf(all_games, mapping, nfl_seasons, flea_seasons, looku
 
     # NFL.com: Div-Title + Overall-1 direkt aus den geparsten teams[].division_rank/overall_rank
     for year, data in nfl_seasons.items():
+        if year not in completed:
+            continue
         for tid_str, tinfo in data.get('teams', {}).items():
             tid = int(tid_str)
             canonical = lookup.get(('nfl', tid, year))
@@ -175,6 +211,8 @@ def compute_postseason_perf(all_games, mapping, nfl_seasons, flea_seasons, looku
 
     # Fleaflicker: berechne Div-Rank + Overall-Rank aus den Regular-Season-Records
     for year, data in flea_seasons.items():
+        if year not in completed:
+            continue
         # W-L-PF pro team_id (regular season only)
         records = defaultdict(lambda: {'w': 0, 'l': 0, 'pf': 0.0})
         for g in data.get('regular_season', []):
@@ -220,6 +258,8 @@ def compute_postseason_perf(all_games, mapping, nfl_seasons, flea_seasons, looku
         if not seasons_data:
             continue
         seasons = sum(1 for d in seasons_data.values() if d['in_league'])
+        if not seasons:
+            continue  # nur in laufender Saison dabei -> noch keine Bilanz
         playoffs = sum(1 for d in seasons_data.values() if d['playoffs'])
         div_titles = sum(1 for d in seasons_data.values() if d['div_title'])
         byes = sum(1 for d in seasons_data.values() if d['bye'])
