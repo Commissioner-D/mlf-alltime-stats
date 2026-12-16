@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-11T02:57:56Z",
+    "generated": "2026-12-16T02:30:02Z",
     "seasons": [
       2015,
       2016,
@@ -15,7 +15,7 @@
       2025,
       2026
     ],
-    "total_games": 1351
+    "total_games": 1359
   },
   "teams": [
     {
@@ -155,29 +155,29 @@
         "team": "Chuck Pirates",
         "active": true,
         "seasons": 12,
-        "games": 172,
+        "games": 173,
         "wins": 100,
-        "losses": 72,
+        "losses": 73,
         "ties": 0,
-        "pct": 0.581,
-        "points": 16552.22,
-        "points_against": 15045.72,
-        "avg_pg": 96.23,
-        "avg_ps": 1379.35
+        "pct": 0.578,
+        "points": 16618.56,
+        "points_against": 15137.66,
+        "avg_pg": 96.06,
+        "avg_ps": 1384.88
       },
       {
         "team": "New Fernitz Dudemeisters",
         "active": true,
         "seasons": 12,
-        "games": 167,
-        "wins": 86,
+        "games": 168,
+        "wins": 87,
         "losses": 80,
         "ties": 1,
-        "pct": 0.515,
-        "points": 14773.1,
-        "points_against": 14575.6,
-        "avg_pg": 88.46,
-        "avg_ps": 1231.09
+        "pct": 0.518,
+        "points": 14868.74,
+        "points_against": 14653.02,
+        "avg_pg": 88.5,
+        "avg_ps": 1239.06
       },
       {
         "team": "EiSnare Jerks",
@@ -197,85 +197,85 @@
         "team": "Semmel Warriors",
         "active": true,
         "seasons": 12,
-        "games": 173,
+        "games": 174,
         "wins": 98,
-        "losses": 75,
+        "losses": 76,
         "ties": 0,
-        "pct": 0.566,
-        "points": 16137.7,
-        "points_against": 15140.42,
-        "avg_pg": 93.28,
-        "avg_ps": 1344.81
+        "pct": 0.563,
+        "points": 16236.76,
+        "points_against": 15261.16,
+        "avg_pg": 93.31,
+        "avg_ps": 1353.06
       },
       {
         "team": "X-Ray Sackers",
         "active": true,
         "seasons": 12,
-        "games": 164,
+        "games": 165,
         "wins": 62,
-        "losses": 102,
+        "losses": 103,
         "ties": 0,
-        "pct": 0.378,
-        "points": 13768.68,
-        "points_against": 15129.14,
-        "avg_pg": 83.96,
-        "avg_ps": 1147.39
+        "pct": 0.376,
+        "points": 13875.76,
+        "points_against": 15261.24,
+        "avg_pg": 84.1,
+        "avg_ps": 1156.31
       },
       {
         "team": "Saurau Lightning Rockets",
         "active": true,
         "seasons": 12,
-        "games": 174,
+        "games": 175,
         "wins": 87,
-        "losses": 87,
+        "losses": 88,
         "ties": 0,
-        "pct": 0.5,
-        "points": 14844.6,
-        "points_against": 15022.1,
-        "avg_pg": 85.31,
-        "avg_ps": 1237.05
+        "pct": 0.497,
+        "points": 14902.18,
+        "points_against": 15151.48,
+        "avg_pg": 85.16,
+        "avg_ps": 1241.85
       },
       {
         "team": "Toronto WaterBoyz",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 63,
-        "losses": 99,
+        "losses": 100,
         "ties": 0,
-        "pct": 0.389,
-        "points": 13433.46,
-        "points_against": 14932.54,
-        "avg_pg": 82.92,
-        "avg_ps": 1119.45
+        "pct": 0.387,
+        "points": 13534.0,
+        "points_against": 15041.84,
+        "avg_pg": 83.03,
+        "avg_ps": 1127.83
       },
       {
         "team": "Graz Moeflers",
         "active": true,
         "seasons": 12,
-        "games": 177,
-        "wins": 110,
+        "games": 178,
+        "wins": 111,
         "losses": 67,
         "ties": 0,
-        "pct": 0.621,
-        "points": 16695.84,
-        "points_against": 15735.32,
-        "avg_pg": 94.33,
-        "avg_ps": 1391.32
+        "pct": 0.624,
+        "points": 16827.94,
+        "points_against": 15842.4,
+        "avg_pg": 94.54,
+        "avg_ps": 1402.33
       },
       {
         "team": "Graz Scoundrels",
         "active": true,
         "seasons": 12,
-        "games": 169,
-        "wins": 76,
+        "games": 170,
+        "wins": 77,
         "losses": 92,
         "ties": 1,
-        "pct": 0.45,
-        "points": 14878.44,
-        "points_against": 15517.84,
-        "avg_pg": 88.04,
-        "avg_ps": 1239.87
+        "pct": 0.453,
+        "points": 14999.18,
+        "points_against": 15616.9,
+        "avg_pg": 88.23,
+        "avg_ps": 1249.93
       },
       {
         "team": "Orange Thrashers",
@@ -323,15 +323,15 @@
         "team": "Cheeseheads",
         "active": true,
         "seasons": 5,
-        "games": 70,
-        "wins": 30,
+        "games": 71,
+        "wins": 31,
         "losses": 40,
         "ties": 0,
-        "pct": 0.429,
-        "points": 6457.72,
-        "points_against": 6618.18,
-        "avg_pg": 92.25,
-        "avg_ps": 1291.54
+        "pct": 0.437,
+        "points": 6567.02,
+        "points_against": 6718.72,
+        "avg_pg": 92.49,
+        "avg_ps": 1313.4
       },
       {
         "team": "Cloud Chasers",
@@ -365,15 +365,15 @@
         "team": "Vienna BBB",
         "active": true,
         "seasons": 11,
-        "games": 155,
+        "games": 156,
         "wins": 77,
-        "losses": 78,
+        "losses": 79,
         "ties": 0,
-        "pct": 0.497,
-        "points": 13333.2,
-        "points_against": 13640.14,
-        "avg_pg": 86.02,
-        "avg_ps": 1212.11
+        "pct": 0.494,
+        "points": 13438.38,
+        "points_against": 13764.36,
+        "avg_pg": 86.14,
+        "avg_ps": 1221.67
       },
       {
         "team": "SV Hinterberg",
@@ -407,29 +407,29 @@
         "team": "Corncob Stealers",
         "active": true,
         "seasons": 7,
-        "games": 96,
+        "games": 97,
         "wins": 47,
-        "losses": 49,
+        "losses": 50,
         "ties": 0,
-        "pct": 0.49,
-        "points": 9174.08,
-        "points_against": 9018.64,
-        "avg_pg": 95.56,
-        "avg_ps": 1310.58
+        "pct": 0.485,
+        "points": 9251.5,
+        "points_against": 9114.28,
+        "avg_pg": 95.38,
+        "avg_ps": 1321.64
       },
       {
         "team": "Graz Raccoons",
         "active": true,
         "seasons": 12,
-        "games": 175,
-        "wins": 102,
+        "games": 176,
+        "wins": 103,
         "losses": 73,
         "ties": 0,
-        "pct": 0.583,
-        "points": 16628.1,
-        "points_against": 15599.78,
-        "avg_pg": 95.02,
-        "avg_ps": 1385.67
+        "pct": 0.585,
+        "points": 16721.48,
+        "points_against": 15688.74,
+        "avg_pg": 95.01,
+        "avg_ps": 1393.46
       },
       {
         "team": "SchallerstrosnPackers",
@@ -463,57 +463,57 @@
         "team": "Großarl Goats",
         "active": true,
         "seasons": 3,
-        "games": 41,
-        "wins": 23,
+        "games": 42,
+        "wins": 24,
         "losses": 18,
         "ties": 0,
-        "pct": 0.561,
-        "points": 4238.42,
-        "points_against": 3824.72,
-        "avg_pg": 103.38,
-        "avg_ps": 1412.81
+        "pct": 0.571,
+        "points": 4367.8,
+        "points_against": 3882.3,
+        "avg_pg": 104.0,
+        "avg_ps": 1455.93
       },
       {
         "team": "Waltendorf Walrus",
         "active": true,
         "seasons": 4,
-        "games": 57,
-        "wins": 37,
+        "games": 58,
+        "wins": 38,
         "losses": 20,
         "ties": 0,
-        "pct": 0.649,
-        "points": 5686.96,
-        "points_against": 5331.0,
-        "avg_pg": 99.77,
-        "avg_ps": 1421.74
+        "pct": 0.655,
+        "points": 5778.9,
+        "points_against": 5397.34,
+        "avg_pg": 99.64,
+        "avg_ps": 1444.73
       },
       {
         "team": "Sparkling Unicorns",
         "active": true,
         "seasons": 3,
-        "games": 43,
-        "wins": 23,
+        "games": 44,
+        "wins": 24,
         "losses": 20,
         "ties": 0,
-        "pct": 0.535,
-        "points": 4076.18,
-        "points_against": 3879.76,
-        "avg_pg": 94.79,
-        "avg_ps": 1358.73
+        "pct": 0.545,
+        "points": 4200.4,
+        "points_against": 3984.94,
+        "avg_pg": 95.46,
+        "avg_ps": 1400.13
       },
       {
         "team": "Herz-Jesu Hillbillies",
         "active": true,
         "seasons": 2,
-        "games": 27,
+        "games": 28,
         "wins": 7,
-        "losses": 20,
+        "losses": 21,
         "ties": 0,
-        "pct": 0.259,
-        "points": 2289.0,
-        "points_against": 2576.42,
-        "avg_pg": 84.78,
-        "avg_ps": 1144.5
+        "pct": 0.25,
+        "points": 2377.96,
+        "points_against": 2669.8,
+        "avg_pg": 84.93,
+        "avg_ps": 1188.98
       }
     ],
     "regular_season": [
@@ -521,29 +521,29 @@
         "team": "Chuck Pirates",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 97,
-        "losses": 65,
+        "losses": 66,
         "ties": 0,
-        "pct": 0.599,
-        "points": 15532.52,
-        "points_against": 13993.62,
-        "avg_pg": 95.88,
-        "avg_ps": 1294.38
+        "pct": 0.595,
+        "points": 15598.86,
+        "points_against": 14085.56,
+        "avg_pg": 95.7,
+        "avg_ps": 1299.9
       },
       {
         "team": "New Fernitz Dudemeisters",
         "active": true,
         "seasons": 12,
-        "games": 162,
-        "wins": 85,
+        "games": 163,
+        "wins": 86,
         "losses": 76,
         "ties": 1,
-        "pct": 0.525,
-        "points": 14341.0,
-        "points_against": 14090.82,
-        "avg_pg": 88.52,
-        "avg_ps": 1195.08
+        "pct": 0.528,
+        "points": 14436.64,
+        "points_against": 14168.24,
+        "avg_pg": 88.57,
+        "avg_ps": 1203.05
       },
       {
         "team": "EiSnare Jerks",
@@ -563,85 +563,85 @@
         "team": "Semmel Warriors",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 92,
-        "losses": 70,
+        "losses": 71,
         "ties": 0,
-        "pct": 0.568,
-        "points": 15101.38,
-        "points_against": 14151.02,
-        "avg_pg": 93.22,
-        "avg_ps": 1258.45
+        "pct": 0.564,
+        "points": 15200.44,
+        "points_against": 14271.76,
+        "avg_pg": 93.25,
+        "avg_ps": 1266.7
       },
       {
         "team": "X-Ray Sackers",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 61,
-        "losses": 101,
+        "losses": 102,
         "ties": 0,
-        "pct": 0.377,
-        "points": 13562.16,
-        "points_against": 14889.44,
-        "avg_pg": 83.72,
-        "avg_ps": 1130.18
+        "pct": 0.374,
+        "points": 13669.24,
+        "points_against": 15021.54,
+        "avg_pg": 83.86,
+        "avg_ps": 1139.1
       },
       {
         "team": "Saurau Lightning Rockets",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 78,
-        "losses": 84,
+        "losses": 85,
         "ties": 0,
-        "pct": 0.481,
-        "points": 13655.98,
-        "points_against": 13976.98,
-        "avg_pg": 84.3,
-        "avg_ps": 1138.0
+        "pct": 0.479,
+        "points": 13713.56,
+        "points_against": 14106.36,
+        "avg_pg": 84.13,
+        "avg_ps": 1142.8
       },
       {
         "team": "Toronto WaterBoyz",
         "active": true,
         "seasons": 12,
-        "games": 162,
+        "games": 163,
         "wins": 63,
-        "losses": 99,
+        "losses": 100,
         "ties": 0,
-        "pct": 0.389,
-        "points": 13433.46,
-        "points_against": 14932.54,
-        "avg_pg": 82.92,
-        "avg_ps": 1119.45
+        "pct": 0.387,
+        "points": 13534.0,
+        "points_against": 15041.84,
+        "avg_pg": 83.03,
+        "avg_ps": 1127.83
       },
       {
         "team": "Graz Moeflers",
         "active": true,
         "seasons": 12,
-        "games": 162,
-        "wins": 100,
+        "games": 163,
+        "wins": 101,
         "losses": 62,
         "ties": 0,
-        "pct": 0.617,
-        "points": 15154.82,
-        "points_against": 14409.16,
-        "avg_pg": 93.55,
-        "avg_ps": 1262.9
+        "pct": 0.62,
+        "points": 15286.92,
+        "points_against": 14516.24,
+        "avg_pg": 93.78,
+        "avg_ps": 1273.91
       },
       {
         "team": "Graz Scoundrels",
         "active": true,
         "seasons": 12,
-        "games": 162,
-        "wins": 73,
+        "games": 163,
+        "wins": 74,
         "losses": 88,
         "ties": 1,
-        "pct": 0.451,
-        "points": 14200.24,
-        "points_against": 14800.92,
-        "avg_pg": 87.66,
-        "avg_ps": 1183.35
+        "pct": 0.454,
+        "points": 14320.98,
+        "points_against": 14899.98,
+        "avg_pg": 87.86,
+        "avg_ps": 1193.42
       },
       {
         "team": "Orange Thrashers",
@@ -689,15 +689,15 @@
         "team": "Cheeseheads",
         "active": true,
         "seasons": 5,
-        "games": 69,
-        "wins": 30,
+        "games": 70,
+        "wins": 31,
         "losses": 39,
         "ties": 0,
-        "pct": 0.435,
-        "points": 6366.06,
-        "points_against": 6511.24,
-        "avg_pg": 92.26,
-        "avg_ps": 1273.21
+        "pct": 0.443,
+        "points": 6475.36,
+        "points_against": 6611.78,
+        "avg_pg": 92.51,
+        "avg_ps": 1295.07
       },
       {
         "team": "Cloud Chasers",
@@ -731,15 +731,15 @@
         "team": "Vienna BBB",
         "active": true,
         "seasons": 11,
-        "games": 148,
+        "games": 149,
         "wins": 74,
-        "losses": 74,
+        "losses": 75,
         "ties": 0,
-        "pct": 0.5,
-        "points": 12713.4,
-        "points_against": 12985.2,
-        "avg_pg": 85.9,
-        "avg_ps": 1155.76
+        "pct": 0.497,
+        "points": 12818.58,
+        "points_against": 13109.42,
+        "avg_pg": 86.03,
+        "avg_ps": 1165.33
       },
       {
         "team": "SV Hinterberg",
@@ -773,29 +773,29 @@
         "team": "Corncob Stealers",
         "active": true,
         "seasons": 7,
-        "games": 96,
+        "games": 97,
         "wins": 47,
-        "losses": 49,
+        "losses": 50,
         "ties": 0,
-        "pct": 0.49,
-        "points": 9174.08,
-        "points_against": 9018.64,
-        "avg_pg": 95.56,
-        "avg_ps": 1310.58
+        "pct": 0.485,
+        "points": 9251.5,
+        "points_against": 9114.28,
+        "avg_pg": 95.38,
+        "avg_ps": 1321.64
       },
       {
         "team": "Graz Raccoons",
         "active": true,
         "seasons": 12,
-        "games": 162,
-        "wins": 95,
+        "games": 163,
+        "wins": 96,
         "losses": 67,
         "ties": 0,
-        "pct": 0.586,
-        "points": 15302.78,
-        "points_against": 14169.16,
-        "avg_pg": 94.46,
-        "avg_ps": 1275.23
+        "pct": 0.589,
+        "points": 15396.16,
+        "points_against": 14258.12,
+        "avg_pg": 94.45,
+        "avg_ps": 1283.01
       },
       {
         "team": "SchallerstrosnPackers",
@@ -829,57 +829,57 @@
         "team": "Großarl Goats",
         "active": true,
         "seasons": 3,
-        "games": 41,
-        "wins": 23,
+        "games": 42,
+        "wins": 24,
         "losses": 18,
         "ties": 0,
-        "pct": 0.561,
-        "points": 4238.42,
-        "points_against": 3824.72,
-        "avg_pg": 103.38,
-        "avg_ps": 1412.81
+        "pct": 0.571,
+        "points": 4367.8,
+        "points_against": 3882.3,
+        "avg_pg": 104.0,
+        "avg_ps": 1455.93
       },
       {
         "team": "Waltendorf Walrus",
         "active": true,
         "seasons": 4,
-        "games": 55,
-        "wins": 35,
+        "games": 56,
+        "wins": 36,
         "losses": 20,
         "ties": 0,
-        "pct": 0.636,
-        "points": 5381.12,
-        "points_against": 5105.44,
-        "avg_pg": 97.84,
-        "avg_ps": 1345.28
+        "pct": 0.643,
+        "points": 5473.06,
+        "points_against": 5171.78,
+        "avg_pg": 97.73,
+        "avg_ps": 1368.27
       },
       {
         "team": "Sparkling Unicorns",
         "active": true,
         "seasons": 3,
-        "games": 41,
-        "wins": 22,
+        "games": 42,
+        "wins": 23,
         "losses": 19,
         "ties": 0,
-        "pct": 0.537,
-        "points": 3878.5,
-        "points_against": 3686.2,
-        "avg_pg": 94.6,
-        "avg_ps": 1292.83
+        "pct": 0.548,
+        "points": 4002.72,
+        "points_against": 3791.38,
+        "avg_pg": 95.3,
+        "avg_ps": 1334.24
       },
       {
         "team": "Herz-Jesu Hillbillies",
         "active": true,
         "seasons": 2,
-        "games": 27,
+        "games": 28,
         "wins": 7,
-        "losses": 20,
+        "losses": 21,
         "ties": 0,
-        "pct": 0.259,
-        "points": 2289.0,
-        "points_against": 2576.42,
-        "avg_pg": 84.78,
-        "avg_ps": 1144.5
+        "pct": 0.25,
+        "points": 2377.96,
+        "points_against": 2669.8,
+        "avg_pg": 84.93,
+        "avg_ps": 1188.98
       }
     ],
     "postseason": [
@@ -1540,28 +1540,28 @@
     {
       "team": "Chuck Pirates",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 7,
-      "playoffs_pct": 0.636,
+      "playoffs_pct": 0.583,
       "division_titles": 5,
-      "division_titles_pct": 0.455,
+      "division_titles_pct": 0.417,
       "first_bye": 3,
-      "first_bye_pct": 0.273,
+      "first_bye_pct": 0.25,
       "first_overall": 2,
-      "first_overall_pct": 0.182
+      "first_overall_pct": 0.167
     },
     {
       "team": "New Fernitz Dudemeisters",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 4,
-      "playoffs_pct": 0.364,
-      "division_titles": 2,
-      "division_titles_pct": 0.182,
+      "playoffs_pct": 0.333,
+      "division_titles": 3,
+      "division_titles_pct": 0.25,
       "first_bye": 1,
-      "first_bye_pct": 0.091,
+      "first_bye_pct": 0.083,
       "first_overall": 1,
-      "first_overall_pct": 0.091
+      "first_overall_pct": 0.083
     },
     {
       "team": "EiSnare Jerks",
@@ -1579,50 +1579,50 @@
     {
       "team": "Semmel Warriors",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 6,
-      "playoffs_pct": 0.545,
+      "playoffs_pct": 0.5,
       "division_titles": 6,
-      "division_titles_pct": 0.545,
+      "division_titles_pct": 0.5,
       "first_bye": 3,
-      "first_bye_pct": 0.273,
+      "first_bye_pct": 0.25,
       "first_overall": 2,
-      "first_overall_pct": 0.182
+      "first_overall_pct": 0.167
     },
     {
       "team": "X-Ray Sackers",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 1,
-      "playoffs_pct": 0.091,
+      "playoffs_pct": 0.083,
       "division_titles": 1,
-      "division_titles_pct": 0.091,
+      "division_titles_pct": 0.083,
       "first_bye": 1,
-      "first_bye_pct": 0.091,
+      "first_bye_pct": 0.083,
       "first_overall": 1,
-      "first_overall_pct": 0.091
+      "first_overall_pct": 0.083
     },
     {
       "team": "Saurau Lightning Rockets",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 5,
-      "playoffs_pct": 0.455,
+      "playoffs_pct": 0.417,
       "division_titles": 4,
-      "division_titles_pct": 0.364,
+      "division_titles_pct": 0.333,
       "first_bye": 1,
-      "first_bye_pct": 0.091,
+      "first_bye_pct": 0.083,
       "first_overall": 0,
       "first_overall_pct": 0.0
     },
     {
       "team": "Toronto WaterBoyz",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 0,
       "playoffs_pct": 0.0,
-      "division_titles": 0,
-      "division_titles_pct": 0.0,
+      "division_titles": 1,
+      "division_titles_pct": 0.083,
       "first_bye": 0,
       "first_bye_pct": 0.0,
       "first_overall": 0,
@@ -1631,26 +1631,26 @@
     {
       "team": "Graz Moeflers",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 7,
-      "playoffs_pct": 0.636,
+      "playoffs_pct": 0.583,
       "division_titles": 3,
-      "division_titles_pct": 0.273,
+      "division_titles_pct": 0.25,
       "first_bye": 2,
-      "first_bye_pct": 0.182,
+      "first_bye_pct": 0.167,
       "first_overall": 1,
-      "first_overall_pct": 0.091
+      "first_overall_pct": 0.083
     },
     {
       "team": "Graz Scoundrels",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 5,
-      "playoffs_pct": 0.455,
+      "playoffs_pct": 0.417,
       "division_titles": 3,
-      "division_titles_pct": 0.273,
+      "division_titles_pct": 0.25,
       "first_bye": 2,
-      "first_bye_pct": 0.182,
+      "first_bye_pct": 0.167,
       "first_overall": 0,
       "first_overall_pct": 0.0
     },
@@ -1696,9 +1696,9 @@
     {
       "team": "Cheeseheads",
       "active": true,
-      "seasons": 4,
+      "seasons": 5,
       "playoffs": 1,
-      "playoffs_pct": 0.25,
+      "playoffs_pct": 0.2,
       "division_titles": 0,
       "division_titles_pct": 0.0,
       "first_bye": 0,
@@ -1735,13 +1735,13 @@
     {
       "team": "Vienna BBB",
       "active": true,
-      "seasons": 10,
+      "seasons": 11,
       "playoffs": 5,
-      "playoffs_pct": 0.5,
+      "playoffs_pct": 0.455,
       "division_titles": 3,
-      "division_titles_pct": 0.3,
+      "division_titles_pct": 0.273,
       "first_bye": 1,
-      "first_bye_pct": 0.1,
+      "first_bye_pct": 0.091,
       "first_overall": 0,
       "first_overall_pct": 0.0
     },
@@ -1774,7 +1774,7 @@
     {
       "team": "Corncob Stealers",
       "active": true,
-      "seasons": 6,
+      "seasons": 7,
       "playoffs": 0,
       "playoffs_pct": 0.0,
       "division_titles": 0,
@@ -1787,15 +1787,15 @@
     {
       "team": "Graz Raccoons",
       "active": true,
-      "seasons": 11,
+      "seasons": 12,
       "playoffs": 7,
-      "playoffs_pct": 0.636,
+      "playoffs_pct": 0.583,
       "division_titles": 6,
-      "division_titles_pct": 0.545,
+      "division_titles_pct": 0.5,
       "first_bye": 4,
-      "first_bye_pct": 0.364,
+      "first_bye_pct": 0.333,
       "first_overall": 1,
-      "first_overall_pct": 0.091
+      "first_overall_pct": 0.083
     },
     {
       "team": "SchallerstrosnPackers",
@@ -1826,37 +1826,37 @@
     {
       "team": "Großarl Goats",
       "active": true,
-      "seasons": 2,
+      "seasons": 3,
       "playoffs": 0,
       "playoffs_pct": 0.0,
-      "division_titles": 0,
-      "division_titles_pct": 0.0,
+      "division_titles": 1,
+      "division_titles_pct": 0.333,
       "first_bye": 0,
       "first_bye_pct": 0.0,
-      "first_overall": 0,
-      "first_overall_pct": 0.0
+      "first_overall": 1,
+      "first_overall_pct": 0.333
     },
     {
       "team": "Waltendorf Walrus",
+      "active": true,
+      "seasons": 4,
+      "playoffs": 1,
+      "playoffs_pct": 0.25,
+      "division_titles": 2,
+      "division_titles_pct": 0.5,
+      "first_bye": 1,
+      "first_bye_pct": 0.25,
+      "first_overall": 1,
+      "first_overall_pct": 0.25
+    },
+    {
+      "team": "Sparkling Unicorns",
       "active": true,
       "seasons": 3,
       "playoffs": 1,
       "playoffs_pct": 0.333,
       "division_titles": 1,
       "division_titles_pct": 0.333,
-      "first_bye": 1,
-      "first_bye_pct": 0.333,
-      "first_overall": 1,
-      "first_overall_pct": 0.333
-    },
-    {
-      "team": "Sparkling Unicorns",
-      "active": true,
-      "seasons": 2,
-      "playoffs": 1,
-      "playoffs_pct": 0.5,
-      "division_titles": 1,
-      "division_titles_pct": 0.5,
       "first_bye": 0,
       "first_bye_pct": 0.0,
       "first_overall": 0,
@@ -1865,7 +1865,7 @@
     {
       "team": "Herz-Jesu Hillbillies",
       "active": true,
-      "seasons": 1,
+      "seasons": 2,
       "playoffs": 0,
       "playoffs_pct": 0.0,
       "division_titles": 0,
@@ -5167,11 +5167,11 @@
         ]
       },
       "X-Ray Sackers": {
-        "wins": 17,
+        "wins": 18,
         "losses": 6,
         "ties": 0,
-        "pf": 2109.16,
-        "pa": 1869.46,
+        "pf": 2241.26,
+        "pa": 1976.54,
         "games": [
           {
             "season": 2015,
@@ -5402,6 +5402,16 @@
             "sa": 112.4,
             "team_id": 1743851,
             "game_id": "58878277"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 132.1,
+            "sa": 107.08,
+            "team_id": 1743851,
+            "game_id": "58878343"
           }
         ]
       },
@@ -8350,10 +8360,10 @@
       },
       "Cheeseheads": {
         "wins": 7,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "pf": 936.62,
-        "pa": 767.1,
+        "pf": 1037.16,
+        "pa": 876.4,
         "games": [
           {
             "season": 2022,
@@ -8444,6 +8454,16 @@
             "sa": 87.14,
             "team_id": 1740691,
             "game_id": "58878263"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 100.54,
+            "sa": 109.3,
+            "team_id": 1740691,
+            "game_id": "58878345"
           }
         ]
       },
@@ -10367,10 +10387,10 @@
       },
       "Waltendorf Walrus": {
         "wins": 3,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 673.1,
-        "pa": 678.78,
+        "pf": 739.44,
+        "pa": 770.72,
         "games": [
           {
             "season": 2023,
@@ -10441,6 +10461,16 @@
             "sa": 103.06,
             "team_id": 1730487,
             "game_id": "58878306"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 66.34,
+            "sa": 91.94,
+            "team_id": 1730487,
+            "game_id": "58877046"
           }
         ]
       },
@@ -11043,10 +11073,10 @@
       },
       "Graz Moeflers": {
         "wins": 6,
-        "losses": 17,
+        "losses": 18,
         "ties": 0,
-        "pf": 1869.46,
-        "pa": 2109.16,
+        "pf": 1976.54,
+        "pa": 2241.26,
         "games": [
           {
             "season": 2015,
@@ -11277,6 +11307,16 @@
             "sa": 124.48,
             "team_id": 1743544,
             "game_id": "58878277"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 107.08,
+            "sa": 132.1,
+            "team_id": 1743544,
+            "game_id": "58878343"
           }
         ]
       },
@@ -14560,11 +14600,11 @@
         ]
       },
       "Herz-Jesu Hillbillies": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
         "ties": 0,
-        "pf": 328.68,
-        "pa": 259.66,
+        "pf": 422.06,
+        "pa": 348.62,
         "games": [
           {
             "season": 2025,
@@ -14595,6 +14635,16 @@
             "sa": 116.16,
             "team_id": 1740277,
             "game_id": "58878270"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 93.38,
+            "sa": 88.96,
+            "team_id": 1740277,
+            "game_id": "58878344"
           }
         ]
       }
@@ -16186,10 +16236,10 @@
       },
       "Graz Scoundrels": {
         "wins": 11,
-        "losses": 12,
+        "losses": 13,
         "ties": 0,
-        "pf": 2153.44,
-        "pa": 2066.76,
+        "pf": 2252.5,
+        "pa": 2187.5,
         "games": [
           {
             "season": 2015,
@@ -16420,6 +16470,16 @@
             "sa": 82.32,
             "team_id": 1743511,
             "game_id": "58878305"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 99.06,
+            "sa": 120.74,
+            "team_id": 1743511,
+            "game_id": "58877044"
           }
         ]
       },
@@ -19606,11 +19666,11 @@
         ]
       },
       "Corncob Stealers": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 957.9,
-        "pa": 1016.44,
+        "pf": 1053.54,
+        "pa": 1093.86,
         "games": [
           {
             "season": 2021,
@@ -19721,6 +19781,16 @@
             "sa": 122.14,
             "team_id": 1743561,
             "game_id": "58878276"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 95.64,
+            "sa": 77.42,
+            "team_id": 1743561,
+            "game_id": "58878342"
           }
         ]
       },
@@ -21360,11 +21430,11 @@
         ]
       },
       "Semmel Warriors": {
-        "wins": 12,
+        "wins": 13,
         "losses": 11,
         "ties": 0,
-        "pf": 2066.76,
-        "pa": 2153.44,
+        "pf": 2187.5,
+        "pa": 2252.5,
         "games": [
           {
             "season": 2015,
@@ -21595,6 +21665,16 @@
             "sa": 132.18,
             "team_id": 1748415,
             "game_id": "58878305"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 120.74,
+            "sa": 99.06,
+            "team_id": 1748415,
+            "game_id": "58877044"
           }
         ]
       },
@@ -24978,10 +25058,10 @@
       },
       "Großarl Goats": {
         "wins": 2,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pf": 460.48,
-        "pa": 568.4,
+        "pf": 518.06,
+        "pa": 697.78,
         "games": [
           {
             "season": 2024,
@@ -25032,6 +25112,16 @@
             "sa": 112.56,
             "team_id": 1748858,
             "game_id": "58878264"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 57.58,
+            "sa": 129.38,
+            "team_id": 1748858,
+            "game_id": "58878347"
           }
         ]
       },
@@ -28550,10 +28640,10 @@
       },
       "Sparkling Unicorns": {
         "wins": 1,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 483.18,
-        "pa": 527.82,
+        "pf": 588.36,
+        "pa": 652.04,
         "games": [
           {
             "season": 2024,
@@ -28614,6 +28704,16 @@
             "sa": 30.6,
             "team_id": 1745690,
             "game_id": "58878308"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 105.18,
+            "sa": 124.22,
+            "team_id": 1745690,
+            "game_id": "58878346"
           }
         ]
       },
@@ -29389,10 +29489,10 @@
       },
       "New Fernitz Dudemeisters": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 1016.44,
-        "pa": 957.9,
+        "pf": 1093.86,
+        "pa": 1053.54,
         "games": [
           {
             "season": 2021,
@@ -29503,6 +29603,16 @@
             "sa": 77.4,
             "team_id": 1743547,
             "game_id": "58878276"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 77.42,
+            "sa": 95.64,
+            "team_id": 1743547,
+            "game_id": "58878342"
           }
         ]
       },
@@ -30395,11 +30505,11 @@
     },
     "Cheeseheads": {
       "Toronto WaterBoyz": {
-        "wins": 2,
+        "wins": 3,
         "losses": 7,
         "ties": 0,
-        "pf": 767.1,
-        "pa": 936.62,
+        "pf": 876.4,
+        "pa": 1037.16,
         "games": [
           {
             "season": 2022,
@@ -30490,6 +30600,16 @@
             "sa": 127.58,
             "team_id": 1744030,
             "game_id": "58878263"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 109.3,
+            "sa": 100.54,
+            "team_id": 1744030,
+            "game_id": "58878345"
           }
         ]
       },
@@ -31621,11 +31741,11 @@
         ]
       },
       "Chuck Pirates": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
         "ties": 0,
-        "pf": 678.78,
-        "pa": 673.1,
+        "pf": 770.72,
+        "pa": 739.44,
         "games": [
           {
             "season": 2023,
@@ -31696,6 +31816,16 @@
             "sa": 84.76,
             "team_id": 1740692,
             "game_id": "58878306"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 91.94,
+            "sa": 66.34,
+            "team_id": 1740692,
+            "game_id": "58877046"
           }
         ]
       },
@@ -32158,11 +32288,11 @@
         ]
       },
       "Vienna BBB": {
-        "wins": 5,
+        "wins": 6,
         "losses": 1,
         "ties": 0,
-        "pf": 527.82,
-        "pa": 483.18,
+        "pf": 652.04,
+        "pa": 588.36,
         "games": [
           {
             "season": 2024,
@@ -32223,6 +32353,16 @@
             "sa": 86.98,
             "team_id": 1748478,
             "game_id": "58878308"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 124.22,
+            "sa": 105.18,
+            "team_id": 1748478,
+            "game_id": "58878346"
           }
         ]
       },
@@ -32724,11 +32864,11 @@
         ]
       },
       "Saurau Lightning Rockets": {
-        "wins": 3,
+        "wins": 4,
         "losses": 2,
         "ties": 0,
-        "pf": 568.4,
-        "pa": 460.48,
+        "pf": 697.78,
+        "pa": 518.06,
         "games": [
           {
             "season": 2024,
@@ -32779,6 +32919,16 @@
             "sa": 74.24,
             "team_id": 1749149,
             "game_id": "58878264"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 129.38,
+            "sa": 57.58,
+            "team_id": 1749149,
+            "game_id": "58878347"
           }
         ]
       },
@@ -33203,10 +33353,10 @@
       },
       "Graz Raccoons": {
         "wins": 1,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "pf": 259.66,
-        "pa": 328.68,
+        "pf": 348.62,
+        "pa": 422.06,
         "games": [
           {
             "season": 2025,
@@ -33237,6 +33387,16 @@
             "sa": 102.82,
             "team_id": 1748247,
             "game_id": "58878270"
+          },
+          {
+            "season": 2026,
+            "week": 14,
+            "type": "regular",
+            "round": null,
+            "sf": 88.96,
+            "sa": 93.38,
+            "team_id": 1748247,
+            "game_id": "58878344"
           }
         ]
       },

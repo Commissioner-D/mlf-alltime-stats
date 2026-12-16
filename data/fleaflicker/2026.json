@@ -1138,6 +1138,86 @@
       "t2_id": 1748478,
       "t2_name": "Sparkling Unicorns",
       "t2_score": 60.0
+    },
+    {
+      "week": 14,
+      "game_id": "58878344",
+      "t1_id": 1748247,
+      "t1_name": "Herz-Jesu Hillbillies",
+      "t1_score": 88.96,
+      "t2_id": 1740277,
+      "t2_name": "Graz Raccoons",
+      "t2_score": 93.38
+    },
+    {
+      "week": 14,
+      "game_id": "58877046",
+      "t1_id": 1730487,
+      "t1_name": "Chuck Pirates",
+      "t1_score": 66.34,
+      "t2_id": 1740692,
+      "t2_name": "Waltendorf Walrus",
+      "t2_score": 91.94
+    },
+    {
+      "week": 14,
+      "game_id": "58878343",
+      "t1_id": 1743851,
+      "t1_name": "Graz Moeflers",
+      "t1_score": 132.1,
+      "t2_id": 1743544,
+      "t2_name": "X-Ray Sackers",
+      "t2_score": 107.08
+    },
+    {
+      "week": 14,
+      "game_id": "58878342",
+      "t1_id": 1743561,
+      "t1_name": "New Fernitz Dudemeisters",
+      "t1_score": 95.64,
+      "t2_id": 1743547,
+      "t2_name": "Corncob Stealers",
+      "t2_score": 77.42
+    },
+    {
+      "week": 14,
+      "game_id": "58878345",
+      "t1_id": 1740691,
+      "t1_name": "Toronto WaterBoyz",
+      "t1_score": 100.54,
+      "t2_id": 1744030,
+      "t2_name": "Cheeseheads",
+      "t2_score": 109.3
+    },
+    {
+      "week": 14,
+      "game_id": "58877044",
+      "t1_id": 1743511,
+      "t1_name": "Semmel Warriors",
+      "t1_score": 99.06,
+      "t2_id": 1748415,
+      "t2_name": "Graz Scoundrels",
+      "t2_score": 120.74
+    },
+    {
+      "week": 14,
+      "game_id": "58878346",
+      "t1_id": 1745690,
+      "t1_name": "Vienna BBB",
+      "t1_score": 105.18,
+      "t2_id": 1748478,
+      "t2_name": "Sparkling Unicorns",
+      "t2_score": 124.22
+    },
+    {
+      "week": 14,
+      "game_id": "58878347",
+      "t1_id": 1749149,
+      "t1_name": "Großarl Goats",
+      "t1_score": 129.38,
+      "t2_id": 1748858,
+      "t2_name": "Saurau Lightning Rockets",
+      "t2_score": 57.58
     }
   ],
   "postseason": [],
