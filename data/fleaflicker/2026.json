@@ -1220,7 +1220,30 @@
       "t2_score": 57.58
     }
   ],
-  "postseason": [],
+  "postseason": [
+    {
+      "week": 15,
+      "game_id": "59740265",
+      "t1_id": 1740691,
+      "t1_name": "Toronto WaterBoyz",
+      "t1_score": 110.18,
+      "t2_id": 1740277,
+      "t2_name": "Graz Raccoons",
+      "t2_score": 81.38,
+      "round": "Quarterfinal"
+    },
+    {
+      "week": 15,
+      "game_id": "59740264",
+      "t1_id": 1743561,
+      "t1_name": "New Fernitz Dudemeisters",
+      "t1_score": 102.46,
+      "t2_id": 1743851,
+      "t2_name": "Graz Moeflers",
+      "t2_score": 116.78,
+      "round": "Quarterfinal"
+    }
+  ],
   "champion_id": null,
   "runner_up_id": null
 }

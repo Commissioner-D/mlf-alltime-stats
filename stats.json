@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-17T16:09:56Z",
+    "generated": "2026-12-22T14:26:25Z",
     "seasons": [
       2015,
       2016,
@@ -15,7 +15,7 @@
       2025,
       2026
     ],
-    "total_games": 1359
+    "total_games": 1361
   },
   "teams": [
     {
@@ -169,15 +169,15 @@
         "team": "New Fernitz Dudemeisters",
         "active": true,
         "seasons": 12,
-        "games": 168,
+        "games": 169,
         "wins": 87,
-        "losses": 80,
+        "losses": 81,
         "ties": 1,
-        "pct": 0.518,
-        "points": 14868.74,
-        "points_against": 14653.02,
-        "avg_pg": 88.5,
-        "avg_ps": 1239.06
+        "pct": 0.515,
+        "points": 14971.2,
+        "points_against": 14769.8,
+        "avg_pg": 88.59,
+        "avg_ps": 1247.6
       },
       {
         "team": "EiSnare Jerks",
@@ -239,29 +239,29 @@
         "team": "Toronto WaterBoyz",
         "active": true,
         "seasons": 12,
-        "games": 163,
-        "wins": 63,
+        "games": 164,
+        "wins": 64,
         "losses": 100,
         "ties": 0,
-        "pct": 0.387,
-        "points": 13534.0,
-        "points_against": 15041.84,
-        "avg_pg": 83.03,
-        "avg_ps": 1127.83
+        "pct": 0.39,
+        "points": 13644.18,
+        "points_against": 15123.22,
+        "avg_pg": 83.2,
+        "avg_ps": 1137.02
       },
       {
         "team": "Graz Moeflers",
         "active": true,
         "seasons": 12,
-        "games": 178,
-        "wins": 111,
+        "games": 179,
+        "wins": 112,
         "losses": 67,
         "ties": 0,
-        "pct": 0.624,
-        "points": 16827.94,
-        "points_against": 15842.4,
-        "avg_pg": 94.54,
-        "avg_ps": 1402.33
+        "pct": 0.626,
+        "points": 16944.72,
+        "points_against": 15944.86,
+        "avg_pg": 94.66,
+        "avg_ps": 1412.06
       },
       {
         "team": "Graz Scoundrels",
@@ -421,15 +421,15 @@
         "team": "Graz Raccoons",
         "active": true,
         "seasons": 12,
-        "games": 176,
+        "games": 177,
         "wins": 103,
-        "losses": 73,
+        "losses": 74,
         "ties": 0,
-        "pct": 0.585,
-        "points": 16721.48,
-        "points_against": 15688.74,
-        "avg_pg": 95.01,
-        "avg_ps": 1393.46
+        "pct": 0.582,
+        "points": 16802.86,
+        "points_against": 15798.92,
+        "avg_pg": 94.93,
+        "avg_ps": 1400.24
       },
       {
         "team": "SchallerstrosnPackers",
@@ -900,16 +900,16 @@
       {
         "team": "New Fernitz Dudemeisters",
         "active": true,
-        "seasons": 4,
-        "games": 5,
+        "seasons": 5,
+        "games": 6,
         "wins": 1,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pct": 0.2,
-        "points": 432.1,
-        "points_against": 484.78,
-        "avg_pg": 86.42,
-        "avg_ps": 108.03
+        "pct": 0.167,
+        "points": 534.56,
+        "points_against": 601.56,
+        "avg_pg": 89.09,
+        "avg_ps": 106.91
       },
       {
         "team": "EiSnare Jerks",
@@ -968,18 +968,32 @@
         "avg_ps": 237.72
       },
       {
+        "team": "Toronto WaterBoyz",
+        "active": true,
+        "seasons": 1,
+        "games": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "pct": 1.0,
+        "points": 110.18,
+        "points_against": 81.38,
+        "avg_pg": 110.18,
+        "avg_ps": 110.18
+      },
+      {
         "team": "Graz Moeflers",
         "active": true,
-        "seasons": 7,
-        "games": 15,
-        "wins": 10,
+        "seasons": 8,
+        "games": 16,
+        "wins": 11,
         "losses": 5,
         "ties": 0,
-        "pct": 0.667,
-        "points": 1541.02,
-        "points_against": 1326.16,
-        "avg_pg": 102.73,
-        "avg_ps": 220.15
+        "pct": 0.688,
+        "points": 1657.8,
+        "points_against": 1428.62,
+        "avg_pg": 103.61,
+        "avg_ps": 207.23
       },
       {
         "team": "Graz Scoundrels",
@@ -1096,16 +1110,16 @@
       {
         "team": "Graz Raccoons",
         "active": true,
-        "seasons": 7,
-        "games": 13,
+        "seasons": 8,
+        "games": 14,
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pct": 0.538,
-        "points": 1325.32,
-        "points_against": 1430.62,
-        "avg_pg": 101.95,
-        "avg_ps": 189.33
+        "pct": 0.5,
+        "points": 1406.7,
+        "points_against": 1540.8,
+        "avg_pg": 100.48,
+        "avg_ps": 175.84
       },
       {
         "team": "Ragnitz Couchpotatos",
@@ -1554,8 +1568,8 @@
       "team": "New Fernitz Dudemeisters",
       "active": true,
       "seasons": 12,
-      "playoffs": 4,
-      "playoffs_pct": 0.333,
+      "playoffs": 5,
+      "playoffs_pct": 0.417,
       "division_titles": 3,
       "division_titles_pct": 0.25,
       "first_bye": 1,
@@ -1619,8 +1633,8 @@
       "team": "Toronto WaterBoyz",
       "active": true,
       "seasons": 12,
-      "playoffs": 0,
-      "playoffs_pct": 0.0,
+      "playoffs": 1,
+      "playoffs_pct": 0.083,
       "division_titles": 1,
       "division_titles_pct": 0.083,
       "first_bye": 0,
@@ -1632,8 +1646,8 @@
       "team": "Graz Moeflers",
       "active": true,
       "seasons": 12,
-      "playoffs": 7,
-      "playoffs_pct": 0.583,
+      "playoffs": 8,
+      "playoffs_pct": 0.667,
       "division_titles": 3,
       "division_titles_pct": 0.25,
       "first_bye": 2,
@@ -1788,8 +1802,8 @@
       "team": "Graz Raccoons",
       "active": true,
       "seasons": 12,
-      "playoffs": 7,
-      "playoffs_pct": 0.583,
+      "playoffs": 8,
+      "playoffs_pct": 0.667,
       "division_titles": 6,
       "division_titles_pct": 0.5,
       "first_bye": 4,
@@ -6355,11 +6369,11 @@
         ]
       },
       "New Fernitz Dudemeisters": {
-        "wins": 3,
+        "wins": 4,
         "losses": 2,
         "ties": 0,
-        "pf": 428.24,
-        "pa": 397.82,
+        "pf": 545.02,
+        "pa": 500.28,
         "games": [
           {
             "season": 2018,
@@ -6410,6 +6424,16 @@
             "sa": 79.66,
             "team_id": 1743851,
             "game_id": "57242564"
+          },
+          {
+            "season": 2026,
+            "week": 15,
+            "type": "postseason",
+            "round": "Quarterfinal",
+            "sf": 116.78,
+            "sa": 102.46,
+            "team_id": 1743851,
+            "game_id": "59740264"
           }
         ]
       },
@@ -6946,11 +6970,11 @@
         ]
       },
       "Graz Raccoons": {
-        "wins": 8,
+        "wins": 9,
         "losses": 16,
         "ties": 0,
-        "pf": 2014.96,
-        "pa": 2358.78,
+        "pf": 2125.14,
+        "pa": 2440.16,
         "games": [
           {
             "season": 2015,
@@ -7191,6 +7215,16 @@
             "sa": 112.4,
             "team_id": 1740691,
             "game_id": "58878330"
+          },
+          {
+            "season": 2026,
+            "week": 15,
+            "type": "postseason",
+            "round": "Quarterfinal",
+            "sf": 110.18,
+            "sa": 81.38,
+            "team_id": 1740691,
+            "game_id": "59740265"
           }
         ]
       },
@@ -12872,10 +12906,10 @@
       },
       "Toronto WaterBoyz": {
         "wins": 16,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 2358.78,
-        "pa": 2014.96,
+        "pf": 2440.16,
+        "pa": 2125.14,
         "games": [
           {
             "season": 2015,
@@ -13116,6 +13150,16 @@
             "sa": 122.14,
             "team_id": 1740277,
             "game_id": "58878330"
+          },
+          {
+            "season": 2026,
+            "week": 15,
+            "type": "postseason",
+            "round": "Quarterfinal",
+            "sf": 81.38,
+            "sa": 110.18,
+            "team_id": 1740277,
+            "game_id": "59740265"
           }
         ]
       },
@@ -19539,10 +19583,10 @@
       },
       "Graz Moeflers": {
         "wins": 2,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pf": 397.82,
-        "pa": 428.24,
+        "pf": 500.28,
+        "pa": 545.02,
         "games": [
           {
             "season": 2018,
@@ -19593,6 +19637,16 @@
             "sa": 77.18,
             "team_id": 1743561,
             "game_id": "57242564"
+          },
+          {
+            "season": 2026,
+            "week": 15,
+            "type": "postseason",
+            "round": "Quarterfinal",
+            "sf": 102.46,
+            "sa": 116.78,
+            "team_id": 1743561,
+            "game_id": "59740264"
           }
         ]
       },
