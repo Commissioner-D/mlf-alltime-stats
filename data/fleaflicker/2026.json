@@ -1242,6 +1242,28 @@
       "t2_name": "Graz Moeflers",
       "t2_score": 116.78,
       "round": "Quarterfinal"
+    },
+    {
+      "week": 16,
+      "game_id": "59793694",
+      "t1_id": 1749149,
+      "t1_name": "Großarl Goats",
+      "t1_score": 120.1,
+      "t2_id": 1743851,
+      "t2_name": "Graz Moeflers",
+      "t2_score": 91.08,
+      "round": "Semifinal"
+    },
+    {
+      "week": 16,
+      "game_id": "59793695",
+      "t1_id": 1740692,
+      "t1_name": "Waltendorf Walrus",
+      "t1_score": 72.14,
+      "t2_id": 1740691,
+      "t2_name": "Toronto WaterBoyz",
+      "t2_score": 84.0,
+      "round": "Semifinal"
     }
   ],
   "champion_id": null,

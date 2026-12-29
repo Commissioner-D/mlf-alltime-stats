@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-24T16:55:51Z",
+    "generated": "2026-12-29T15:16:35Z",
     "seasons": [
       2015,
       2016,
@@ -15,7 +15,7 @@
       2025,
       2026
     ],
-    "total_games": 1361
+    "total_games": 1363
   },
   "teams": [
     {
@@ -239,29 +239,29 @@
         "team": "Toronto WaterBoyz",
         "active": true,
         "seasons": 12,
-        "games": 164,
-        "wins": 64,
+        "games": 165,
+        "wins": 65,
         "losses": 100,
         "ties": 0,
-        "pct": 0.39,
-        "points": 13644.18,
-        "points_against": 15123.22,
+        "pct": 0.394,
+        "points": 13728.18,
+        "points_against": 15195.36,
         "avg_pg": 83.2,
-        "avg_ps": 1137.02
+        "avg_ps": 1144.02
       },
       {
         "team": "Graz Moeflers",
         "active": true,
         "seasons": 12,
-        "games": 179,
+        "games": 180,
         "wins": 112,
-        "losses": 67,
+        "losses": 68,
         "ties": 0,
-        "pct": 0.626,
-        "points": 16944.72,
-        "points_against": 15944.86,
-        "avg_pg": 94.66,
-        "avg_ps": 1412.06
+        "pct": 0.622,
+        "points": 17035.8,
+        "points_against": 16064.96,
+        "avg_pg": 94.64,
+        "avg_ps": 1419.65
       },
       {
         "team": "Graz Scoundrels",
@@ -463,29 +463,29 @@
         "team": "Großarl Goats",
         "active": true,
         "seasons": 3,
-        "games": 42,
-        "wins": 24,
+        "games": 43,
+        "wins": 25,
         "losses": 18,
         "ties": 0,
-        "pct": 0.571,
-        "points": 4367.8,
-        "points_against": 3882.3,
-        "avg_pg": 104.0,
-        "avg_ps": 1455.93
+        "pct": 0.581,
+        "points": 4487.9,
+        "points_against": 3973.38,
+        "avg_pg": 104.37,
+        "avg_ps": 1495.97
       },
       {
         "team": "Waltendorf Walrus",
         "active": true,
         "seasons": 4,
-        "games": 58,
+        "games": 59,
         "wins": 38,
-        "losses": 20,
+        "losses": 21,
         "ties": 0,
-        "pct": 0.655,
-        "points": 5778.9,
-        "points_against": 5397.34,
-        "avg_pg": 99.64,
-        "avg_ps": 1444.73
+        "pct": 0.644,
+        "points": 5851.04,
+        "points_against": 5481.34,
+        "avg_pg": 99.17,
+        "avg_ps": 1462.76
       },
       {
         "team": "Sparkling Unicorns",
@@ -971,29 +971,29 @@
         "team": "Toronto WaterBoyz",
         "active": true,
         "seasons": 1,
-        "games": 1,
-        "wins": 1,
+        "games": 2,
+        "wins": 2,
         "losses": 0,
         "ties": 0,
         "pct": 1.0,
-        "points": 110.18,
-        "points_against": 81.38,
-        "avg_pg": 110.18,
-        "avg_ps": 110.18
+        "points": 194.18,
+        "points_against": 153.52,
+        "avg_pg": 97.09,
+        "avg_ps": 194.18
       },
       {
         "team": "Graz Moeflers",
         "active": true,
         "seasons": 8,
-        "games": 16,
+        "games": 17,
         "wins": 11,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pct": 0.688,
-        "points": 1657.8,
-        "points_against": 1428.62,
-        "avg_pg": 103.61,
-        "avg_ps": 207.23
+        "pct": 0.647,
+        "points": 1748.88,
+        "points_against": 1548.72,
+        "avg_pg": 102.88,
+        "avg_ps": 218.61
       },
       {
         "team": "Graz Scoundrels",
@@ -1136,18 +1136,32 @@
         "avg_ps": 317.1
       },
       {
-        "team": "Waltendorf Walrus",
+        "team": "Großarl Goats",
         "active": true,
         "seasons": 1,
-        "games": 2,
-        "wins": 2,
+        "games": 1,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
         "pct": 1.0,
-        "points": 305.84,
-        "points_against": 225.56,
-        "avg_pg": 152.92,
-        "avg_ps": 305.84
+        "points": 120.1,
+        "points_against": 91.08,
+        "avg_pg": 120.1,
+        "avg_ps": 120.1
+      },
+      {
+        "team": "Waltendorf Walrus",
+        "active": true,
+        "seasons": 2,
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "pct": 0.667,
+        "points": 377.98,
+        "points_against": 309.56,
+        "avg_pg": 125.99,
+        "avg_ps": 188.99
       },
       {
         "team": "Sparkling Unicorns",
@@ -1841,12 +1855,12 @@
       "team": "Großarl Goats",
       "active": true,
       "seasons": 3,
-      "playoffs": 0,
-      "playoffs_pct": 0.0,
+      "playoffs": 1,
+      "playoffs_pct": 0.333,
       "division_titles": 1,
       "division_titles_pct": 0.333,
-      "first_bye": 0,
-      "first_bye_pct": 0.0,
+      "first_bye": 1,
+      "first_bye_pct": 0.333,
       "first_overall": 1,
       "first_overall_pct": 0.333
     },
@@ -1854,12 +1868,12 @@
       "team": "Waltendorf Walrus",
       "active": true,
       "seasons": 4,
-      "playoffs": 1,
-      "playoffs_pct": 0.25,
+      "playoffs": 2,
+      "playoffs_pct": 0.5,
       "division_titles": 2,
       "division_titles_pct": 0.5,
-      "first_bye": 1,
-      "first_bye_pct": 0.25,
+      "first_bye": 2,
+      "first_bye_pct": 0.5,
       "first_overall": 1,
       "first_overall_pct": 0.25
     },
@@ -6733,10 +6747,10 @@
       },
       "Großarl Goats": {
         "wins": 2,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "pf": 222.76,
-        "pa": 182.82,
+        "pf": 313.84,
+        "pa": 302.92,
         "games": [
           {
             "season": 2024,
@@ -6757,6 +6771,16 @@
             "sa": 75.1,
             "team_id": 1743851,
             "game_id": "58878312"
+          },
+          {
+            "season": 2026,
+            "week": 16,
+            "type": "postseason",
+            "round": "Semifinal",
+            "sf": 91.08,
+            "sa": 120.1,
+            "team_id": 1743851,
+            "game_id": "59793694"
           }
         ]
       },
@@ -8502,11 +8526,11 @@
         ]
       },
       "Waltendorf Walrus": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
         "ties": 0,
-        "pf": 318.9,
-        "pa": 306.72,
+        "pf": 402.9,
+        "pa": 378.86,
         "games": [
           {
             "season": 2023,
@@ -8537,6 +8561,16 @@
             "sa": 140.54,
             "team_id": 1740691,
             "game_id": "58878317"
+          },
+          {
+            "season": 2026,
+            "week": 16,
+            "type": "postseason",
+            "round": "Semifinal",
+            "sf": 84.0,
+            "sa": 72.14,
+            "team_id": 1740691,
+            "game_id": "59793695"
           }
         ]
       },
@@ -31943,10 +31977,10 @@
       },
       "Toronto WaterBoyz": {
         "wins": 2,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "pf": 306.72,
-        "pa": 318.9,
+        "pf": 378.86,
+        "pa": 402.9,
         "games": [
           {
             "season": 2023,
@@ -31977,6 +32011,16 @@
             "sa": 101.98,
             "team_id": 1740692,
             "game_id": "58878317"
+          },
+          {
+            "season": 2026,
+            "week": 16,
+            "type": "postseason",
+            "round": "Semifinal",
+            "sf": 72.14,
+            "sa": 84.0,
+            "team_id": 1740692,
+            "game_id": "59793695"
           }
         ]
       },
@@ -33172,11 +33216,11 @@
         ]
       },
       "Graz Moeflers": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
         "ties": 0,
-        "pf": 182.82,
-        "pa": 222.76,
+        "pf": 302.92,
+        "pa": 313.84,
         "games": [
           {
             "season": 2024,
@@ -33197,6 +33241,16 @@
             "sa": 89.4,
             "team_id": 1749149,
             "game_id": "58878312"
+          },
+          {
+            "season": 2026,
+            "week": 16,
+            "type": "postseason",
+            "round": "Semifinal",
+            "sf": 120.1,
+            "sa": 91.08,
+            "team_id": 1749149,
+            "game_id": "59793694"
           }
         ]
       },
